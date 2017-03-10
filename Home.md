@@ -61,9 +61,11 @@ Response - {"shortUrl":"http://localhost:8080/tn2zFu"}
 Request - curl -H "Content-Type: application/json" -X GET --user test123:Ya4JCDab http://localhost:8080/statistic/test123
 Response - {"https://www.google.co.in":1} 
 ```
-Url Redirection - 
-You can actually check the redirection is happening by hitting the short url available in /register API call.
-
+####Url Redirection 
+```
+You can actually check if link is being redirected by hitting the short url in browser   
+which is available in respose of /register API call.
+```
   
  
 
