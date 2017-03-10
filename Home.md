@@ -1,15 +1,15 @@
-#Prerequisites - 
+###Prerequisites - 
  Java8  
  maven
 
-#Used framework and libraries- 
+###Used framework and libraries- 
  Spring boot  
  Spring security  
  Spring data JPA  
  H2database  
  Apache commons-lang3  
 
-#Set Up - 
+###Set Up - 
  Clone the repository - 
  git clone https://github.com/Anvay-Rajhansa/shortener.git
 
@@ -27,12 +27,12 @@ mvn clean install
  This will download all the dependencies and will generate the executable jar in target directory.
  Jar with name'shortener-0.0.1-SNAPSHOT.jar' will be present in target directory
 
-#Excecution - 
+###Excecution - 
 After done with primary setup you can start the execution of the application with this command -
     mvn spring-boot:run
 This will start the application on 8080 port.
 
-#Usage - 
+###Usage - 
 In total there are three exposed APIs and working of thosed explained with curl command -
 ```
 /account 
