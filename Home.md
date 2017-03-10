@@ -25,9 +25,9 @@ git clone https://github.com/Anvay-Rajhansa/shortener.git
 ```
  You can see following files in this directory
 ``` 
-  - pom.xml    
-  - README.md  
-  - src
+ - pom.xml    
+ - README.md  
+ - src
 ```
  Run following mvn command to download dependencies and generating build.
 ```
