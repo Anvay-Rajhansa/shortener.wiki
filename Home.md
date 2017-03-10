@@ -24,7 +24,6 @@ git clone https://github.com/Anvay-Rajhansa/shortener.git
  cd shortener
 ```
  You can see following files in this directory
- shortener 
 ``` 
   - pom.xml    
   - README.md  
@@ -35,7 +34,7 @@ git clone https://github.com/Anvay-Rajhansa/shortener.git
 mvn clean install
 ```
  This will download all the dependencies and will generate the executable jar in target directory.
- Jar with name'shortener-0.0.1-SNAPSHOT.jar' will be present in target directory
+ Jar with name 'shortener-0.0.1-SNAPSHOT.jar' will be present in target directory.
 
 ###Excecution - 
 After done with primary setup you can start the execution of the application with this command -
@@ -45,13 +44,15 @@ mvn spring-boot:run
 This will start the application on 8080 port.
 
 ###Usage - 
-In total there are three exposed APIs and working of thosed explained with curl command -
+In total, there are three exposed APIs and working of which is explained with curl command -
+
+####/account 
 ```
-/account 
 Request - curl -H "Content-Type: application/json" -X POST -d '{"accountId":"test123"}' http://localhost:8080/account
 Response - {"status":true,"description":"Your account is opened","password":"Ya4JCDab"}
-
-/register
+```
+####/register
+```
 Request - curl -H "Content-Type: application/json" -X POST -d '{"url":"https://www.google.co.in", "redirectType":301}' --user test123:Ya4JCDab http://localhost:8080/register
 Response - {"shortUrl":"http://localhost:8080/tn2zFu"}
 
