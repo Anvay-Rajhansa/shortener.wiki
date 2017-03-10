@@ -1,13 +1,13 @@
 #Prerequisites - 
- Java8
+ Java8  
  maven
 
 #Used framework and libraries- 
- Spring boot
- Spring security
- Spring data JPA
- H2database
- Apache commons-lang3
+ Spring boot  
+ Spring security  
+ Spring data JPA  
+ H2database  
+ Apache commons-lang3  
 
 #Set Up - 
  Clone the repository - 
@@ -17,22 +17,24 @@
  cd shortener
  You can see following files in this directory
  shortener 
-  - pom.xml  
+  - pom.xml    
   - README.md  
   - src
  Run following mvn command to download dependencies and generating build.
- mvn clean install
- this will download all the dependencies and will generate the executable jar in target directory.
+```
+mvn clean install
+```
+ This will download all the dependencies and will generate the executable jar in target directory.
  Jar with name'shortener-0.0.1-SNAPSHOT.jar' will be present in target directory
 
 #Excecution - 
 After done with primary setup you can start the execution of the application with this command -
-mvn spring-boot:run
+    mvn spring-boot:run
 This will start the application on 8080 port.
 
 #Usage - 
 In total there are three exposed APIs and working of thosed explained with curl command -
-
+```
 /account 
 Request - curl -H "Content-Type: application/json" -X POST -d '{"accountId":"test123"}' http://localhost:8080/account
 Response - {"status":true,"description":"Your account is opened","password":"Ya4JCDab"}
@@ -44,7 +46,7 @@ Response - {"shortUrl":"http://localhost:8080/tn2zFu"}
 /statistic/{AccountId}
 Request - curl -H "Content-Type: application/json" -X GET --user test123:Ya4JCDab http://localhost:8080/statistic/test123
 Response - {"https://www.google.co.in":1} 
- 
+```
 Url Redirection - 
 You can actually check the redirection is happening by hitting the short url available in /register API call.
 
