@@ -1,25 +1,35 @@
 ###Prerequisites - 
- Java8  
- maven
+```
+ - Java8  
+ - maven
+```
 
 ###Used framework and libraries- 
- Spring boot  
- Spring security  
- Spring data JPA  
- H2database  
- Apache commons-lang3  
+```
+ - Spring boot  
+ - Spring security  
+ - Spring data JPA  
+ - H2database  
+ - Apache commons-lang3  
+```
 
 ###Set Up - 
  Clone the repository - 
- git clone https://github.com/Anvay-Rajhansa/shortener.git
-
+```
+git clone https://github.com/Anvay-Rajhansa/shortener.git
+```
+ 
  This will create 'shortener' directory in current directory where clone is taken then go to this shortener directory 
+``` 
  cd shortener
+```
  You can see following files in this directory
  shortener 
+``` 
   - pom.xml    
   - README.md  
   - src
+```
  Run following mvn command to download dependencies and generating build.
 ```
 mvn clean install
@@ -29,7 +39,9 @@ mvn clean install
 
 ###Excecution - 
 After done with primary setup you can start the execution of the application with this command -
-    mvn spring-boot:run
+```    
+mvn spring-boot:run
+```
 This will start the application on 8080 port.
 
 ###Usage - 
