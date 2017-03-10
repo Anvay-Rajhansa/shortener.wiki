@@ -55,8 +55,9 @@ Response - {"status":true,"description":"Your account is opened","password":"Ya4
 ```
 Request - curl -H "Content-Type: application/json" -X POST -d '{"url":"https://www.google.co.in", "redirectType":301}' --user test123:Ya4JCDab http://localhost:8080/register
 Response - {"shortUrl":"http://localhost:8080/tn2zFu"}
-
-/statistic/{AccountId}
+```
+####/statistic/{AccountId}
+```
 Request - curl -H "Content-Type: application/json" -X GET --user test123:Ya4JCDab http://localhost:8080/statistic/test123
 Response - {"https://www.google.co.in":1} 
 ```
